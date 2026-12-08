@@ -1,0 +1,156 @@
+{
+  "bot_name": "CampusFAQ Bot",
+  "fallback_responses": [
+    "I'm not sure about that yet. Try asking about exam schedules, lab rules, syllabus, attendance, or coding clubs.",
+    "No matching FAQ found. Type 'help' to see common topics I can answer."
+  ],
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "keywords": [
+        "hi",
+        "hello",
+        "hey",
+        "morning",
+        "evening"
+      ],
+      "responses": [
+        "Hello! Ask me about your CSE syllabus, lab sessions, exams, attendance, or college clubs."
+      ]
+    },
+    {
+      "tag": "syllabus_python",
+      "patterns": [
+        "what is in the python syllabus",
+        "python course topics",
+        "python lab topics",
+        "programming in python syllabus"
+      ],
+      "keywords": [
+        "python",
+        "syllabus",
+        "topics",
+        "course",
+        "curriculum",
+        "functions",
+        "lists",
+        "dictionaries",
+        "files"
+      ],
+      "responses": [
+        "First-year Python typically covers data types, conditionals, loops, functions, lists/tuples/dictionaries, file I/O, exception handling, and basic object-oriented programming."
+      ]
+    },
+    {
+      "tag": "attendance_rule",
+      "patterns": [
+        "what is the minimum attendance required",
+        "attendance percentage rule",
+        "can i sit for exams with low attendance"
+      ],
+      "keywords": [
+        "attendance",
+        "percentage",
+        "absent",
+        "leave",
+        "75",
+        "detained",
+        "eligible"
+      ],
+      "responses": [
+        "Most colleges require at least 75% attendance per subject to appear in end-semester exams. Check your academic handbook for medical or duty leave rules."
+      ]
+    },
+    {
+      "tag": "lab_guidelines",
+      "patterns": [
+        "computer lab rules",
+        "what should i bring to programming lab",
+        "lab record and viva rules"
+      ],
+      "keywords": [
+        "lab",
+        "laboratory",
+        "practical",
+        "record",
+        "journal",
+        "viva",
+        "id",
+        "pendrive"
+      ],
+      "responses": [
+        "Carry your college ID card, lab manual/record, and a pen. Save your code locally or on your student account, and avoid external drives unless permitted."
+      ]
+    },
+    {
+      "tag": "exam_prep",
+      "patterns": [
+        "how to prepare for mid semester exams",
+        "exam tips for first year",
+        "when are internal exams"
+      ],
+      "keywords": [
+        "exam",
+        "exams",
+        "midterm",
+        "internal",
+        "test",
+        "prepare",
+        "study",
+        "marks"
+      ],
+      "responses": [
+        "Review lecture notes and lab programs weekly, solve past question papers under timed conditions, and focus on core concepts rather than cramming syntax."
+      ]
+    },
+    {
+      "tag": "coding_clubs",
+      "patterns": [
+        "how to join the coding club",
+        "tech clubs and ai ml society",
+        "are there hackathons for freshers"
+      ],
+      "keywords": [
+        "club",
+        "clubs",
+        "coding",
+        "hackathon",
+        "society",
+        "community",
+        "join",
+        "aiml",
+        "ai"
+      ],
+      "responses": [
+        "Watch campus notice boards and official student groups at the start of the semester for coding club orientations, AI/ML study circles, and beginner hackathons."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "exit",
+        "quit"
+      ],
+      "keywords": [
+        "bye",
+        "goodbye",
+        "later",
+        "thanks",
+        "thank"
+      ],
+      "responses": [
+        "Good luck with your studies! Come back anytime you have questions."
+      ]
+    }
+  ]
+}
