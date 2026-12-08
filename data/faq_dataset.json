@@ -9,6 +9,7 @@
       "tag": "greeting",
       "patterns": [
         "hi",
+        "hiiii",
         "hello",
         "hey",
         "good morning",
